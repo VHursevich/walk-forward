@@ -11,3 +11,4 @@ jobs:
       - run: python3 -m unittest -v
       - run: python3 sample/printshop.py > sample/orders.csv && git diff --exit-code sample
       - run: python3 -m backtest sample/orders.csv run --gap 2
+      - run: python3 -m bikes.page > rebuilt.html && cmp rebuilt.html docs/index.html

@@ -1,5 +1,9 @@
 # Walk-forward validation
 
+[Replay a year of Capital Bikeshare forecasts](https://vhursevich.github.io/walk-forward/). Inspect every cutoff, switch between one- and seven-day leads and download all 366 forecast pairs. The ridge model improves next-day WAPE by 3.01 percentage points against a four-week mean. A week ahead the gap shrinks to 0.11 points. [Protocol, uncertainty and UCI attribution](bikes/README.md).
+
+## Try a smaller simulation
+
 The weekly forecast wins overall in this simulated print studio. It loses on two of the three product lines.
 
 ~~~sh
