@@ -1,3 +1,4 @@
+from fractions import Fraction
 from collections import defaultdict
 from math import ceil
 from statistics import mean
@@ -7,7 +8,7 @@ from .methods import METHODS
 
 def radius(errors, level):
     """Finite-sample order statistic of strictly available past errors."""
-    k = ceil((len(errors) + 1) * level)
+    k = ceil((len(errors) + 1) * Fraction(str(level)))
     return sorted(errors)[k - 1] if 0 < k <= len(errors) else None
 
 

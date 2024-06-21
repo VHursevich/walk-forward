@@ -91,3 +91,8 @@ class Replay(unittest.TestCase):
         s = measure([x for x in rows if x["model"] == "seasonal"])
         self.assertEqual((s["n"], s["intervals"]), (399, 309))
         self.assertAlmostEqual(s["wape"], 0.19809322)
+
+
+class Quantile(unittest.TestCase):
+    def test_exact_decimal_rank(self):
+        self.assertEqual(radius(range(1, 100), 0.55), 55)
